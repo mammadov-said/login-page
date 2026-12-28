@@ -43,6 +43,10 @@ input {
   font: inherit;
 }
 
+#email {
+  margin-bottom: 20px;
+}
+
 .password-field {
   position: relative;
 }
